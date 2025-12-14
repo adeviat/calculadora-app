@@ -1,5 +1,6 @@
 import styles from './App.module.css'
 import Button from './components/Button/Button'
+import MathOperations from './components/MathOperations/MathOperations'
 import Result from './components/Result/Result'
 
 
@@ -7,7 +8,7 @@ import Result from './components/Result/Result'
 const App = () => {
 
     const clickHandlerFunction = text => {
-        console.log("Button.clickHandler", text)
+        console.log("Button.clickHandler1", text)
     }
 
     console.log("Renderización de APP")
@@ -35,13 +36,7 @@ const App = () => {
                 <button>remove</button>
             </div>
 
-            <div className={styles['math-operations']}>
-                <button>+</button>
-                <button>/</button>
-                <button>*</button>
-                <button>-</button>
-                <button>=</button>
-            </div>
+            <MathOperations />
         </main>
 )}
 

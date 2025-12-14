@@ -1,8 +1,7 @@
-import styles from './Button.module.css'
 import PropTypes from 'prop-types'
 
 const Button = ({ text, clickHandler }) => (
-    <button className={styles['type']} onClick={() => clickHandler(text)}>
+    <button className="button" onClick={() => clickHandler(text)}>
         <span>{text}</span>
     </button>
 )
